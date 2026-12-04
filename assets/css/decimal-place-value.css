@@ -1,14 +1,14 @@
 /* Decimal place value board */
 .dp-board { background: #fff; border: 1px solid var(--border); border-radius: 6px; padding: 28px 24px; box-shadow: 0 12px 32px rgba(26,22,16,.08); }
 .dp-board:fullscreen { display: flex; flex-direction: column; justify-content: center; padding: 6vh 6vw; border: 0; }
-.dp-eq { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(1.8rem, 4vw, 3rem); color: var(--dark); text-align: center; margin-bottom: 18px; font-variant-numeric: tabular-nums; }
+.dp-eq { font-family: 'DM Sans', system-ui, sans-serif; font-weight: 500; font-size: clamp(1.6rem, 3.6vw, 2.6rem); color: var(--dark); text-align: center; margin-bottom: 18px; font-variant-numeric: lining-nums tabular-nums; }
 .dp-board:fullscreen .dp-eq { font-size: 6vw; }
 .dp-chart { overflow-x: auto; }
 .dp-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
 .dp-table th { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mid); font-weight: 500; padding: 8px 4px; border-bottom: 2px solid var(--dark); background: var(--warm-white); }
 .dp-table td { position: relative; text-align: center; padding: 18px 4px; border-left: 1px solid rgba(92,80,64,0.15); transition: background .35s; }
 .dp-table td:first-child { border-left: 0; }
-.dp-digit { font-size: clamp(2.2rem, 6vw, 4.2rem); font-weight: 500; color: var(--dark); font-variant-numeric: tabular-nums; line-height: 1; }
+.dp-digit { font-family: 'DM Sans', system-ui, sans-serif; font-size: clamp(2.2rem, 6vw, 4.2rem); font-weight: 500; color: var(--dark); font-variant-numeric: tabular-nums; line-height: 1; }
 .dp-board:fullscreen .dp-digit { font-size: 10vw; }
 .dp-table .dp-dot-h { width: 18px; border-bottom: 2px solid var(--dark); }
 .dp-table td.dp-dot { width: 18px; font-size: clamp(2.2rem, 6vw, 4.2rem); font-weight: 600; border-left: 0; padding: 18px 0; }
@@ -25,7 +25,7 @@
 .dp-controls .dp-next, .dp-controls .dp-play { background: var(--dark); color: #fff; border-color: var(--dark); }
 .dp-count { font-size: 0.8rem; color: var(--light); min-width: 90px; text-align: center; }
 .dp-seq { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px; margin-top: 20px; }
-.dp-chip { font: inherit; font-size: 0.85rem; cursor: pointer; padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(92,80,64,0.25); background: #fff; color: var(--dark); font-variant-numeric: tabular-nums; }
+.dp-chip { font: inherit; font-variant-numeric: lining-nums tabular-nums; font-size: 0.85rem; cursor: pointer; padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(92,80,64,0.25); background: #fff; color: var(--dark); font-variant-numeric: tabular-nums; }
 .dp-chip.is-regroup { border-color: #B7791F; color: #9A5B00; }
 .dp-chip.is-on { background: var(--dark); color: #fff; border-color: var(--dark); }
 .dp-arrow { color: var(--light); font-size: 0.8rem; }
