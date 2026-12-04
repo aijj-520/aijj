@@ -74,6 +74,111 @@
       "source": "/tools/number-line/decimals.html",
       "destination": "/tools/number-line/decimals",
       "permanent": true
+    },
+    {
+      "source": "/tools/number-line/negative-10-to-10/",
+      "destination": "/tools/number-line/negative-10-to-10",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/negative-10-to-10.html",
+      "destination": "/tools/number-line/negative-10-to-10",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/0-to-10/",
+      "destination": "/tools/number-line/0-to-10",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/0-to-10.html",
+      "destination": "/tools/number-line/0-to-10",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/0-to-20/",
+      "destination": "/tools/number-line/0-to-20",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/0-to-20.html",
+      "destination": "/tools/number-line/0-to-20",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/blank/",
+      "destination": "/tools/number-line/blank",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/blank.html",
+      "destination": "/tools/number-line/blank",
+      "permanent": true
+    },
+    {
+      "source": "/tools/",
+      "destination": "/tools",
+      "permanent": true
+    },
+    {
+      "source": "/tools/coordinate-plane/",
+      "destination": "/tools/coordinate-plane",
+      "permanent": true
+    },
+    {
+      "source": "/tools/coordinate-plane.html",
+      "destination": "/tools/coordinate-plane",
+      "permanent": true
+    },
+    {
+      "source": "/tools/coordinate-plane/first-quadrant/",
+      "destination": "/tools/coordinate-plane/first-quadrant",
+      "permanent": true
+    },
+    {
+      "source": "/tools/coordinate-plane/first-quadrant.html",
+      "destination": "/tools/coordinate-plane/first-quadrant",
+      "permanent": true
+    },
+    {
+      "source": "/tools/coordinate-plane/negative-20-to-20/",
+      "destination": "/tools/coordinate-plane/negative-20-to-20",
+      "permanent": true
+    },
+    {
+      "source": "/tools/coordinate-plane/negative-20-to-20.html",
+      "destination": "/tools/coordinate-plane/negative-20-to-20",
+      "permanent": true
+    },
+    {
+      "source": "/tools/decimal-place-value-chart/",
+      "destination": "/tools/decimal-place-value-chart",
+      "permanent": true
+    },
+    {
+      "source": "/tools/decimal-place-value-chart.html",
+      "destination": "/tools/decimal-place-value-chart",
+      "permanent": true
+    },
+    {
+      "source": "/tools/youtube-timestamp-shifter/",
+      "destination": "/tools/youtube-timestamp-shifter",
+      "permanent": true
+    },
+    {
+      "source": "/tools/youtube-timestamp-shifter.html",
+      "destination": "/tools/youtube-timestamp-shifter",
+      "permanent": true
+    },
+    {
+      "source": "/tools/job-follow-up-planner/",
+      "destination": "/tools/job-follow-up-planner",
+      "permanent": true
+    },
+    {
+      "source": "/tools/job-follow-up-planner.html",
+      "destination": "/tools/job-follow-up-planner",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -148,6 +253,50 @@
     {
       "source": "/tools/number-line/decimals",
       "destination": "/tools/number-line/decimals.html"
+    },
+    {
+      "source": "/tools/number-line/negative-10-to-10",
+      "destination": "/tools/number-line/negative-10-to-10.html"
+    },
+    {
+      "source": "/tools/number-line/0-to-10",
+      "destination": "/tools/number-line/0-to-10.html"
+    },
+    {
+      "source": "/tools/number-line/0-to-20",
+      "destination": "/tools/number-line/0-to-20.html"
+    },
+    {
+      "source": "/tools/number-line/blank",
+      "destination": "/tools/number-line/blank.html"
+    },
+    {
+      "source": "/tools",
+      "destination": "/tools/index.html"
+    },
+    {
+      "source": "/tools/coordinate-plane",
+      "destination": "/tools/coordinate-plane.html"
+    },
+    {
+      "source": "/tools/coordinate-plane/first-quadrant",
+      "destination": "/tools/coordinate-plane/first-quadrant.html"
+    },
+    {
+      "source": "/tools/coordinate-plane/negative-20-to-20",
+      "destination": "/tools/coordinate-plane/negative-20-to-20.html"
+    },
+    {
+      "source": "/tools/decimal-place-value-chart",
+      "destination": "/tools/decimal-place-value-chart.html"
+    },
+    {
+      "source": "/tools/youtube-timestamp-shifter",
+      "destination": "/tools/youtube-timestamp-shifter.html"
+    },
+    {
+      "source": "/tools/job-follow-up-planner",
+      "destination": "/tools/job-follow-up-planner.html"
     }
   ],
   "headers": [

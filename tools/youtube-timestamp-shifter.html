@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>YouTube Timestamp Shifter and Chapter Checker (Free) | AIJJ</title>
+  <meta name="description" content="Shift every YouTube timestamp at once after trimming your video, by seconds or minutes, and check that chapters follow YouTube rules: start at 0:00, three or more, 10 seconds each.">
+  <link rel="canonical" href="https://aijj.net/tools/youtube-timestamp-shifter" />
+  <link rel="alternate" hreflang="en" href="https://aijj.net/tools/youtube-timestamp-shifter" />
+  <link rel="alternate" hreflang="x-default" href="https://aijj.net/tools/youtube-timestamp-shifter" />
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AIJJ">
+  <meta property="og:title" content="YouTube Timestamp Shifter and Chapter Checker">
+  <meta property="og:description" content="Shift every YouTube timestamp at once after trimming your video, by seconds or minutes, and check that chapters follow YouTube rules: start at 0:00, three or more, 10 seconds each.">
+  <meta property="og:url" content="https://aijj.net/tools/youtube-timestamp-shifter">
+  <meta property="og:image" content="https://aijj.net/assets/og/default.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"YouTube Timestamp Shifter and Chapter Checker","url":"https://aijj.net/tools/youtube-timestamp-shifter","description":"Shift every YouTube timestamp at once after trimming your video, by seconds or minutes, and check that chapters follow YouTube rules: start at 0:00, three or more, 10 seconds each.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"AIJJ LLC","url":"https://aijj.net/","logo":{"@type":"ImageObject","url":"https://aijj.net/assets/icons/icon-512.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aijj.net/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://aijj.net/tools"},{"@type":"ListItem","position":3,"name":"YouTube timestamp shifter","item":"https://aijj.net/tools/youtube-timestamp-shifter"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why are my YouTube chapters not showing?","acceptedAnswer":{"@type":"Answer","text":"YouTube shows chapters only when the description has at least three timestamps in order, the first one is 0:00, and every chapter is at least 10 seconds long. The checker on this page flags each of these problems with its line number."}},{"@type":"Question","name":"I cut a few seconds from the start of my video. How do I fix the timestamps?","acceptedAnswer":{"@type":"Answer","text":"Paste the description, choose Earlier, enter the number of seconds you removed (for example 0:07) and copy the result. 0:00 stays at 0:00 and every other timestamp moves 7 seconds earlier."}},{"@type":"Question","name":"I inserted or removed a clip in the middle. Can I shift only part of the list?","acceptedAnswer":{"@type":"Answer","text":"Yes. Enter the point where the edit happened in \"Only shift from\". Timestamps before it stay as they are; the ones after it move."}},{"@type":"Question","name":"Does it keep my other description text?","acceptedAnswer":{"@type":"Answer","text":"Yes. Only the timestamps change. Titles, links and other lines are copied exactly. Formats such as 1:05, 01:05 and 1:02:05 are kept."}},{"@type":"Question","name":"Is anything uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. The text never leaves your browser, and the tool uses no cookies, analytics or ads."}}]}]}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/app-page.css">
+  <link rel="stylesheet" href="/assets/css/guide.css">
+  <link rel="stylesheet" href="/assets/css/tool-motion.css">
+  <link rel="stylesheet" href="/assets/css/tool-page.css">
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">ai<span>jj</span></a>
+  <ul>
+    <li><a href="/#apps">Apps</a></li>
+    <li><a href="/tools">Free tools</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/blog">Blog</a></li>
+    <li><a href="/support">Support</a></li>
+  </ul>
+</nav>
+
+<header class="tl-hero">
+  <div class="breadcrumb"><a href="/">Home</a> / <a href="/tools">Free tools</a> / YouTube timestamp shifter</div>
+  <div class="app-head">
+    <div class="app-icon" style="background:linear-gradient(135deg, #FEE2E2, #FCA5A5)" aria-hidden="true">⏱️</div>
+    <div class="page-label">Free tool · For creators · Runs in your browser</div>
+  </div>
+  <h1>YouTube timestamp shifter:<br><em>fix every chapter at once</em></h1>
+  <p class="page-sub">Trimmed the intro or cut a scene? Paste your description, enter how many seconds to move, and copy back a corrected chapter list. The checker shows why chapters are not appearing.</p>
+</header>
+
+<div class="tl-tool" id="yt-app">
+<form class="tl-panel" autocomplete="off" aria-label="Timestamp shift settings">
+  <fieldset>
+    <legend>Shift every timestamp</legend>
+    <div class="tl-seg" role="radiogroup" aria-label="Direction">
+      <label><input type="radio" name="dir" value="minus"><span>Earlier (−)</span></label>
+      <label><input type="radio" name="dir" value="plus"><span>Later (+)</span></label>
+    </div>
+    <label class="tl-field" style="margin-top:10px">By how much<input name="offset" type="text" inputmode="numeric" placeholder="0:07 or 7"></label>
+    <p class="tl-hint">Trimmed 7 seconds from the intro? Choose Earlier and enter 0:07.</p>
+  </fieldset>
+  <fieldset>
+    <legend>Options</legend>
+    <label class="tl-field">Only shift from (optional)<input name="after" type="text" inputmode="numeric" placeholder="e.g. 3:20"></label>
+    <p class="tl-hint">For a cut or insert in the middle: timestamps before this time stay put.</p>
+    <label class="tl-check"><input type="checkbox" name="keepzero"> Keep 0:00 at 0:00</label>
+    <label class="tl-field" style="margin-top:8px">Video length (optional)<input name="length" type="text" inputmode="numeric" placeholder="e.g. 14:05"></label>
+    <p class="tl-hint">Used to check that the last chapter fits.</p>
+  </fieldset>
+  <p class="tl-msg" role="status" aria-live="polite"></p>
+</form>
+  <div class="tl-stage yt-stage">
+    <div class="tl-card">
+      <div class="tl-out-head"><label class="tl-label" for="yt-in" style="margin:0">1 · Paste your description or chapter list</label><button type="button" class="yt-sample tl-copy" style="padding:7px 12px">Try a sample</button></div>
+      <textarea id="yt-in" class="tl-text yt-in" spellcheck="false" placeholder="0:00 Intro&#10;1:12 First chapter&#10;3:45 Second chapter"></textarea>
+    </div>
+    <div class="tl-card" style="margin-top:16px">
+      <div class="tl-out-head"><label class="tl-label" for="yt-out" style="margin:0">2 · Shifted result</label><button type="button" class="yt-copy tl-download" style="padding:9px 16px">Copy result</button></div>
+      <textarea id="yt-out" class="tl-text yt-out" spellcheck="false" readonly></textarea>
+      <p class="yt-stat tl-hint" aria-live="polite"></p>
+      <div class="tl-label" style="margin-top:14px">3 · Chapter check</div>
+      <ul class="tl-issues" aria-live="polite"></ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<section class="reveal">
+  <div class="section-label">When to use it</div>
+  <h2>Edits that break chapter timestamps</h2>
+  <div class="tl-prose">
+<ul>
+<li><strong>Trimmed the intro:</strong> every chapter is now a few seconds too late. Shift them all earlier.</li>
+<li><strong>Added a sponsor read or an intro card:</strong> shift everything after that point later with "Only shift from".</li>
+<li><strong>Re-uploaded a new cut:</strong> paste the old description and move the timestamps to match the new length.</li>
+<li><strong>Chapters not showing:</strong> paste the list without a shift to see which rule YouTube is rejecting.</li>
+</ul>
+<p>YouTube chapter rules checked here: the first timestamp is 0:00, there are at least three timestamps, they run in order, and each chapter is at least 10 seconds long. If you enter the video length, the last chapter is checked too.</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="reveal">
+  <div class="section-label">FAQ</div>
+  <h2>Common questions</h2>
+  <div class="faq">
+    <details>
+      <summary>Why are my YouTube chapters not showing?</summary>
+      <p>YouTube shows chapters only when the description has at least three timestamps in order, the first one is 0:00, and every chapter is at least 10 seconds long. The checker on this page flags each of these problems with its line number.</p>
+    </details>
+    <details>
+      <summary>I cut a few seconds from the start of my video. How do I fix the timestamps?</summary>
+      <p>Paste the description, choose Earlier, enter the number of seconds you removed (for example 0:07) and copy the result. 0:00 stays at 0:00 and every other timestamp moves 7 seconds earlier.</p>
+    </details>
+    <details>
+      <summary>I inserted or removed a clip in the middle. Can I shift only part of the list?</summary>
+      <p>Yes. Enter the point where the edit happened in &quot;Only shift from&quot;. Timestamps before it stay as they are; the ones after it move.</p>
+    </details>
+    <details>
+      <summary>Does it keep my other description text?</summary>
+      <p>Yes. Only the timestamps change. Titles, links and other lines are copied exactly. Formats such as 1:05, 01:05 and 1:02:05 are kept.</p>
+    </details>
+    <details>
+      <summary>Is anything uploaded?</summary>
+      <p>No. The text never leaves your browser, and the tool uses no cookies, analytics or ads.</p>
+    </details>
+    <details>
+      <summary>How do I get help or report a problem?</summary>
+      <p>Email <a href="mailto:support@aijj.net">support@aijj.net</a> or visit our <a href="/support">Support page</a>.</p>
+    </details>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="reveal">
+  <div class="section-label">Also from AIJJ</div>
+  <h2>Writing the next video, too?</h2>
+  <div class="app-promo-card">
+    <img src="/assets/apps/draftmill/03-result.jpg" width="600" height="1304" alt="Draftmill result screen" loading="lazy" decoding="async">
+    <div>
+      <strong>Draftmill</strong>
+      <p>Titles, captions and outlines from one topic, on iPhone and iPad.</p>
+      <div class="promo-actions">
+        <a class="btn btn-dark" href="https://apps.apple.com/us/app/draftmill/id6806494596" target="_blank" rel="noopener">Download on the App Store →</a>
+        <a class="btn btn-ghost" href="/apps/draftmill">Details</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<footer>
+  <a href="/" class="footer-logo">ai<span>jj</span></a>
+  <p>© 2026 AIJJ LLC · Wyoming, USA</p>
+  <div class="footer-links">
+    <a href="/tools">Free tools</a>
+    <a href="/about">About</a>
+    <a href="/blog">Blog</a>
+    <a href="/privacy">Privacy Policy</a>
+    <a href="/terms">Terms</a>
+    <a href="/support">Support</a>
+  </div>
+</footer>
+
+<script src="/assets/js/reveal.js"></script>
+<script src="/assets/tools/common/aijj-print.js"></script>
+<script src="/assets/tools/youtube-timestamps/youtube-timestamps.js"></script>
+</body>
+</html>

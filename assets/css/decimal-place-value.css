@@ -1,0 +1,33 @@
+/* Decimal place value board */
+.dp-board { background: #fff; border: 1px solid var(--border); border-radius: 6px; padding: 28px 24px; box-shadow: 0 12px 32px rgba(26,22,16,.08); }
+.dp-board:fullscreen { display: flex; flex-direction: column; justify-content: center; padding: 6vh 6vw; border: 0; }
+.dp-eq { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(1.8rem, 4vw, 3rem); color: var(--dark); text-align: center; margin-bottom: 18px; font-variant-numeric: tabular-nums; }
+.dp-board:fullscreen .dp-eq { font-size: 6vw; }
+.dp-chart { overflow-x: auto; }
+.dp-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.dp-table th { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mid); font-weight: 500; padding: 8px 4px; border-bottom: 2px solid var(--dark); background: var(--warm-white); }
+.dp-table td { position: relative; text-align: center; padding: 18px 4px; border-left: 1px solid rgba(92,80,64,0.15); transition: background .35s; }
+.dp-table td:first-child { border-left: 0; }
+.dp-digit { font-size: clamp(2.2rem, 6vw, 4.2rem); font-weight: 500; color: var(--dark); font-variant-numeric: tabular-nums; line-height: 1; }
+.dp-board:fullscreen .dp-digit { font-size: 10vw; }
+.dp-table .dp-dot-h { width: 18px; border-bottom: 2px solid var(--dark); }
+.dp-table td.dp-dot { width: 18px; font-size: clamp(2.2rem, 6vw, 4.2rem); font-weight: 600; border-left: 0; padding: 18px 0; }
+.dp-table td.dp-dot + td { border-left: 0; }
+.dp-table td.is-changed { background: #FFF1C2; }
+.dp-table td.is-to .dp-digit { color: #9A5B00; }
+.dp-table td.is-from { background: #FDE2B8; }
+.dp-badge { position: absolute; top: 4px; right: 6px; font-size: 0.8rem; font-weight: 600; color: #fff; background: #B7791F; border-radius: 999px; padding: 2px 7px; }
+.dp-why { min-height: 3.2em; margin-top: 16px; font-size: 1rem; color: var(--dark); text-align: center; }
+.dp-board:fullscreen .dp-why { font-size: 2.2vw; }
+.dp-controls { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center; margin-top: 18px; }
+.dp-controls button { font: inherit; font-size: 0.85rem; cursor: pointer; border-radius: 4px; padding: 10px 16px; border: 1px solid rgba(92,80,64,0.3); background: #fff; color: var(--dark); }
+.dp-controls button:disabled { opacity: 0.35; cursor: default; }
+.dp-controls .dp-next, .dp-controls .dp-play { background: var(--dark); color: #fff; border-color: var(--dark); }
+.dp-count { font-size: 0.8rem; color: var(--light); min-width: 90px; text-align: center; }
+.dp-seq { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px; margin-top: 20px; }
+.dp-chip { font: inherit; font-size: 0.85rem; cursor: pointer; padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(92,80,64,0.25); background: #fff; color: var(--dark); font-variant-numeric: tabular-nums; }
+.dp-chip.is-regroup { border-color: #B7791F; color: #9A5B00; }
+.dp-chip.is-on { background: var(--dark); color: #fff; border-color: var(--dark); }
+.dp-arrow { color: var(--light); font-size: 0.8rem; }
+#dp-app.is-stale .dp-board { opacity: 0.35; }
+@media (max-width: 600px) { .dp-board { padding: 18px 10px; } .dp-table th { font-size: 0.55rem; letter-spacing: 0; } .dp-badge { font-size: 0.65rem; padding: 1px 5px; } }

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Decimal Place Value Chart with Regrouping: Interactive and Printable | AIJJ</title>
+  <meta name="description" content="Free interactive decimal place value chart that shows regrouping step by step: count by 0.1 or 0.01 and watch 10 tenths become 1 one. Printable PDF with answer key.">
+  <link rel="canonical" href="https://aijj.net/tools/decimal-place-value-chart" />
+  <link rel="alternate" hreflang="en" href="https://aijj.net/tools/decimal-place-value-chart" />
+  <link rel="alternate" hreflang="x-default" href="https://aijj.net/tools/decimal-place-value-chart" />
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AIJJ">
+  <meta property="og:title" content="Interactive Decimal Place Value Chart with Regrouping">
+  <meta property="og:description" content="Free interactive decimal place value chart that shows regrouping step by step: count by 0.1 or 0.01 and watch 10 tenths become 1 one. Printable PDF with answer key.">
+  <meta property="og:url" content="https://aijj.net/tools/decimal-place-value-chart">
+  <meta property="og:image" content="https://aijj.net/assets/og/default.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Interactive Decimal Place Value Chart with Regrouping","url":"https://aijj.net/tools/decimal-place-value-chart","description":"Free interactive decimal place value chart that shows regrouping step by step: count by 0.1 or 0.01 and watch 10 tenths become 1 one. Printable PDF with answer key.","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"AIJJ LLC","url":"https://aijj.net/","logo":{"@type":"ImageObject","url":"https://aijj.net/assets/icons/icon-512.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aijj.net/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://aijj.net/tools"},{"@type":"ListItem","position":3,"name":"Decimal place value chart","item":"https://aijj.net/tools/decimal-place-value-chart"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does regrouping mean with decimals?","acceptedAnswer":{"@type":"Answer","text":"When a column reaches 10, ten of that unit are traded for one of the next larger unit: 10 tenths make 1 one, 10 hundredths make 1 tenth. When subtracting, one larger unit is traded for ten smaller ones."}},{"@type":"Question","name":"Why does 0.9 + 0.1 make 1.0 and not 0.10?","acceptedAnswer":{"@type":"Answer","text":"Adding 1 tenth to 9 tenths gives 10 tenths, which is regrouped as 1 one and 0 tenths. The chart shows the tenths digit returning to 0 while the ones digit goes up by 1."}},{"@type":"Question","name":"Can I show this on a projector or interactive whiteboard?","acceptedAnswer":{"@type":"Answer","text":"Yes. Press Full screen to show the chart large, then use Next, the → key or Play to move through the steps."}},{"@type":"Question","name":"What is on the printable sheet?","acceptedAnswer":{"@type":"Answer","text":"A place value table with one row per step and the changing digits shaded. Choose Student + key to get a blank student page (only the first row filled in) followed by the answer key."}},{"@type":"Question","name":"Is it free, and is anything uploaded?","acceptedAnswer":{"@type":"Answer","text":"It is free with no sign-up, and everything runs on your device with no cookies, analytics or ads."}}]}]}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/app-page.css">
+  <link rel="stylesheet" href="/assets/css/guide.css">
+  <link rel="stylesheet" href="/assets/css/tool-motion.css">
+  <link rel="stylesheet" href="/assets/css/tool-page.css">
+  <link rel="stylesheet" href="/assets/css/decimal-place-value.css">
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">ai<span>jj</span></a>
+  <ul>
+    <li><a href="/#apps">Apps</a></li>
+    <li><a href="/tools">Free tools</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/blog">Blog</a></li>
+    <li><a href="/support">Support</a></li>
+  </ul>
+</nav>
+
+<header class="tl-hero">
+  <div class="breadcrumb"><a href="/">Home</a> / <a href="/tools">Free tools</a> / Decimal place value chart</div>
+  <div class="app-head">
+    <div class="app-icon" style="background:linear-gradient(135deg, #FEF3C7, #FBBF24)" aria-hidden="true">🔢</div>
+    <div class="page-label">Free tool · For teachers · Interactive + PDF</div>
+  </div>
+  <h1>Decimal place value chart:<br><em>watch the regrouping happen</em></h1>
+  <p class="page-sub">Count up or down by 0.1, 0.01 or 0.001 and see each digit move through the place value chart, including the step where 10 tenths become 1 one. Show it on the board, then print the sheet.</p>
+</header>
+
+<div class="tl-tool" id="dp-app" data-preset='{&quot;start&quot;: &quot;0.7&quot;, &quot;step&quot;: &quot;0.1&quot;, &quot;steps&quot;: 6}'>
+<form class="tl-panel" autocomplete="off" aria-label="Decimal place value settings">
+  <fieldset>
+    <legend>Count</legend>
+    <div class="tl-row">
+      <label class="tl-field">Start at<input name="start" type="text" inputmode="decimal"></label>
+      <label class="tl-field">Step
+        <select name="step"><option value="0.001">0.001</option><option value="0.01">0.01</option><option value="0.1">0.1</option><option value="1">1</option><option value="10">10</option></select>
+      </label>
+    </div>
+    <div class="tl-seg" role="radiogroup" aria-label="Add or subtract" style="margin-top:10px">
+      <label><input type="radio" name="op" value="add"><span>Add</span></label>
+      <label><input type="radio" name="op" value="sub"><span>Subtract</span></label>
+    </div>
+    <label class="tl-field" style="margin-top:10px">Number of steps
+      <select name="steps"><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10</option><option>12</option><option>15</option><option>20</option></select>
+    </label>
+  </fieldset>
+  <fieldset>
+    <legend>Printable sheet</legend>
+    <div class="tl-seg" role="radiogroup" aria-label="Sheet type">
+      <label><input type="radio" name="mode" value="filled"><span>Filled in</span></label>
+      <label><input type="radio" name="mode" value="blank"><span>Student + key</span></label>
+    </div>
+    <label class="tl-field" style="margin-top:10px">Paper
+      <select name="paper"><option value="letter">US Letter</option><option value="a4">A4</option></select>
+    </label>
+    <label class="tl-check"><input type="checkbox" name="name"> Name and date line</label>
+    <label class="tl-field" style="margin-top:8px">Title (optional)<input name="title" type="text" maxlength="60" placeholder="e.g. Counting by tenths"></label>
+  </fieldset>
+  <div class="tl-actions">
+    <button type="button" class="tl-download">Download PDF</button>
+    <button type="button" class="tl-copy">Copy link</button>
+  </div>
+  <p class="tl-msg" role="status" aria-live="polite"></p>
+</form>
+  <div class="tl-stage">
+    <div class="dp-board" tabindex="0" aria-label="Place value chart">
+      <div class="dp-eq" aria-live="polite"></div>
+      <div class="dp-chart"></div>
+      <p class="dp-why" aria-live="polite"></p>
+      <div class="dp-controls">
+        <button type="button" class="dp-prev">◀ Back</button>
+        <span class="dp-count"></span>
+        <button type="button" class="dp-next">Next ▶</button>
+        <button type="button" class="dp-play">Play</button>
+        <button type="button" class="dp-reset">Restart</button>
+        <button type="button" class="dp-full">Full screen</button>
+      </div>
+      <div class="dp-seq" aria-label="All steps"></div>
+    </div>
+    <p class="tl-stage-cap">Click Next or press the → key. Shaded columns changed; orange marks a regroup.</p>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<section class="reveal">
+  <div class="section-label">Why it helps</div>
+  <h2>The step most charts cannot show</h2>
+  <div class="tl-prose">
+<p>A static place value chart shows where digits sit, but the hard moment for students is the change from <strong>0.9 to 1.0</strong>, or from <strong>2.99 to 3.00</strong>. This chart counts for you and highlights every column that changes, so the class can see the tenths digit return to 0 while the ones digit goes up by 1.</p>
+<ul>
+<li><strong>Counting by tenths:</strong> start at 0.7, add 0.1 for 6 steps, and pause on the regroup to 1.0.</li>
+<li><strong>Double regrouping:</strong> start at 0.98 and add 0.01; at 1.00 both the hundredths and the tenths regroup.</li>
+<li><strong>Subtracting across zero:</strong> start at 2.03 and subtract 0.01 to show 1 tenth being traded for 10 hundredths.</li>
+<li><strong>Whole numbers too:</strong> a step of 1 or 10 works the same way for ones, tens and hundreds.</li>
+</ul>
+<p>Every setting is kept in the page link, so <em>Copy link</em> saves the example for tomorrow's lesson.</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="reveal">
+  <div class="section-label">FAQ</div>
+  <h2>Common questions</h2>
+  <div class="faq">
+    <details>
+      <summary>What does regrouping mean with decimals?</summary>
+      <p>When a column reaches 10, ten of that unit are traded for one of the next larger unit: 10 tenths make 1 one, 10 hundredths make 1 tenth. When subtracting, one larger unit is traded for ten smaller ones.</p>
+    </details>
+    <details>
+      <summary>Why does 0.9 + 0.1 make 1.0 and not 0.10?</summary>
+      <p>Adding 1 tenth to 9 tenths gives 10 tenths, which is regrouped as 1 one and 0 tenths. The chart shows the tenths digit returning to 0 while the ones digit goes up by 1.</p>
+    </details>
+    <details>
+      <summary>Can I show this on a projector or interactive whiteboard?</summary>
+      <p>Yes. Press Full screen to show the chart large, then use Next, the → key or Play to move through the steps.</p>
+    </details>
+    <details>
+      <summary>What is on the printable sheet?</summary>
+      <p>A place value table with one row per step and the changing digits shaded. Choose Student + key to get a blank student page (only the first row filled in) followed by the answer key.</p>
+    </details>
+    <details>
+      <summary>Is it free, and is anything uploaded?</summary>
+      <p>It is free with no sign-up, and everything runs on your device with no cookies, analytics or ads.</p>
+    </details>
+    <details>
+      <summary>How do I get help or report a problem?</summary>
+      <p>Email <a href="mailto:support@aijj.net">support@aijj.net</a> or visit our <a href="/support">Support page</a>.</p>
+    </details>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="reveal">
+  <div class="cta-box">
+    <div>
+      <h2>More free math printables</h2>
+      <p>Print <a href="/tools/number-line/decimals">decimal number lines</a> in tenths and hundredths, or a <a href="/worksheets">different math worksheet for every student</a>.</p>
+    </div>
+    <a class="btn btn-dark" href="/tools">All free tools →</a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="reveal">
+  <div class="section-label">Also from AIJJ</div>
+  <h2>Planning the lesson, too?</h2>
+  <div class="app-promo-card">
+    <img src="/assets/apps/slateroom/03-result.jpg" width="600" height="1304" alt="Slateroom lesson plan result screen" loading="lazy" decoding="async">
+    <div>
+      <strong>Slateroom</strong>
+      <p>Course outlines and timed lesson plans for teachers, on iPhone and iPad.</p>
+      <div class="promo-actions">
+        <a class="btn btn-dark" href="https://apps.apple.com/us/app/slateroom/id6806487773" target="_blank" rel="noopener">Download on the App Store →</a>
+        <a class="btn btn-ghost" href="/apps/slateroom">Details</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<footer>
+  <a href="/" class="footer-logo">ai<span>jj</span></a>
+  <p>© 2026 AIJJ LLC · Wyoming, USA</p>
+  <div class="footer-links">
+    <a href="/tools">Free tools</a>
+    <a href="/about">About</a>
+    <a href="/blog">Blog</a>
+    <a href="/privacy">Privacy Policy</a>
+    <a href="/terms">Terms</a>
+    <a href="/support">Support</a>
+  </div>
+</footer>
+
+<script src="/assets/js/reveal.js"></script>
+<script src="/assets/tools/common/aijj-print.js"></script>
+<script src="/assets/tools/decimal-place-value/decimal-place-value.js"></script>
+</body>
+</html>

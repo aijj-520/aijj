@@ -125,7 +125,9 @@
     // font size and label thinning
     var maxU = 0;
     t.labels.forEach(function (l) { maxU = Math.max(maxU, labelUnits(l)); });
-    var fs = maxU ? Math.min(hasFrac ? 15 : 13, (sp * 0.82) / maxU) : 12;
+    var rowH0 = (H - M - 16 - (M + headerH)) / lines;
+    var cap = Math.max(11, Math.min(22, rowH0 * 0.13)) + (hasFrac ? 2 : 0);
+    var fs = maxU ? Math.min(cap, (sp * 0.82) / maxU) : 12;
     var every = 1;
     if (fs < 7.5) { fs = 7.5; every = Math.ceil((maxU * fs) / (sp * 0.82)); }
     if (c.labels === 'alt') every = Math.max(every, 2);
