@@ -179,6 +179,56 @@
       "source": "/tools/job-follow-up-planner.html",
       "destination": "/tools/job-follow-up-planner",
       "permanent": true
+    },
+    {
+      "source": "/tools/number-line/tenths-0-to-1/",
+      "destination": "/tools/number-line/tenths-0-to-1",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/tenths-0-to-1.html",
+      "destination": "/tools/number-line/tenths-0-to-1",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/tenths-0-to-2/",
+      "destination": "/tools/number-line/tenths-0-to-2",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/tenths-0-to-2.html",
+      "destination": "/tools/number-line/tenths-0-to-2",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/tenths-0-to-5/",
+      "destination": "/tools/number-line/tenths-0-to-5",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/tenths-0-to-5.html",
+      "destination": "/tools/number-line/tenths-0-to-5",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/hundredths/",
+      "destination": "/tools/number-line/hundredths",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/hundredths.html",
+      "destination": "/tools/number-line/hundredths",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/negative-decimals/",
+      "destination": "/tools/number-line/negative-decimals",
+      "permanent": true
+    },
+    {
+      "source": "/tools/number-line/negative-decimals.html",
+      "destination": "/tools/number-line/negative-decimals",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -297,6 +347,26 @@
     {
       "source": "/tools/job-follow-up-planner",
       "destination": "/tools/job-follow-up-planner.html"
+    },
+    {
+      "source": "/tools/number-line/tenths-0-to-1",
+      "destination": "/tools/number-line/tenths-0-to-1.html"
+    },
+    {
+      "source": "/tools/number-line/tenths-0-to-2",
+      "destination": "/tools/number-line/tenths-0-to-2.html"
+    },
+    {
+      "source": "/tools/number-line/tenths-0-to-5",
+      "destination": "/tools/number-line/tenths-0-to-5.html"
+    },
+    {
+      "source": "/tools/number-line/hundredths",
+      "destination": "/tools/number-line/hundredths.html"
+    },
+    {
+      "source": "/tools/number-line/negative-decimals",
+      "destination": "/tools/number-line/negative-decimals.html"
     }
   ],
   "headers": [
