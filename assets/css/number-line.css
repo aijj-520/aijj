@@ -60,3 +60,15 @@
   .nl-panel { padding: 18px 16px; }
   .nl-row3 { grid-template-columns: 1fr 1fr; }
 }
+
+/* Ready-made printable block (static PDF/PNG) */
+.nl-ready { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; align-items: center; }
+.nl-ready-img img { width: 100%; height: auto; display: block; background: #fff; border-radius: 6px; box-shadow: 0 12px 32px rgba(92, 80, 64, 0.16); }
+.nl-ready h2 { margin-bottom: 16px; }
+.nl-ready-answer { font-size: 1.02rem; line-height: 1.7; margin-bottom: 20px; }
+.nl-ready-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+.nl-ready-note { font-size: 0.9rem; opacity: 0.75; }
+@media (max-width: 760px) { .nl-ready { grid-template-columns: 1fr; gap: 24px; } }
+.nl-ready .btn-ghost { color: var(--dark); border: 1px solid var(--border); }
+.nl-ready .btn-ghost:hover { color: var(--gold); border-color: var(--gold); }
+@media (max-width: 760px) { .nl-ready-btns .btn { flex: 1 1 100%; justify-content: center; } }

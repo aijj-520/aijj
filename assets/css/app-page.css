@@ -115,3 +115,12 @@ h1 { animation: fadeUp 0.6s 0.1s ease both; }
   .info-table th { padding-top: 14px; }
   .info-table td { padding: 4px 0 14px; }
 }
+
+/* Lining figures in headings: Cormorant's default old-style 0 looks like the letter o. */
+h1, h2, h3, .steps li::before { font-variant-numeric: lining-nums; }
+/* Phones 421–560px wide (e.g. iPhone Pro Max 430px) wrapped "Free tools" onto two lines. */
+@media (max-width: 560px) {
+  nav { padding: 14px 16px; gap: 12px; } nav ul { gap: 12px; }
+  nav a { font-size: 0.7rem; letter-spacing: 0.02em; white-space: nowrap; }
+}
+@media (max-width: 370px) { nav ul { gap: 9px; } nav a { font-size: 0.64rem; letter-spacing: 0; } }
